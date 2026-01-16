@@ -6,7 +6,7 @@
   "dependencies": {
     "co": "*",
     "colors": "^1.2.5",
-    "diff": "^3.5.0",
+    "diff": "^8.0.3",
     "promise-limit": "^2.6.0",
     "r2pipe-promise": "1.4.1",
     "rc": "^1.2.7",
